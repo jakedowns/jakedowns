@@ -12,6 +12,17 @@ Please feel free to reach out! [X](https://x.com/jakedowns) | [LinkedIn](https:/
 
 ---
 
+### Currently tinkering with OpenCode
+
+| Package | Purpose |
+|---|---|
+| [<img src="https://cdn.simpleicons.org/npm/CB3837" width="14" height="14" alt="npm">`@jakedowns/opencode-nudge-core`](https://www.npmjs.com/package/@jakedowns/opencode-nudge-core) | Pure nudge policy, rules, matcher, scheduler, wording pools |
+| [<img src="https://cdn.simpleicons.org/npm/CB3837" width="14" height="14" alt="npm">`@jakedowns/opencode-nudge`](https://www.npmjs.com/package/@jakedowns/opencode-nudge) | OpenCode host adapter: hooks, shared state, one `nudge` key/tool |
+| [<img src="https://cdn.simpleicons.org/npm/CB3837" width="14" height="14" alt="npm">`@jakedowns/assistant-voice-opencode-plugin`](https://www.npmjs.com/package/@jakedowns/assistant-voice-opencode-plugin) | Local Piper TTS: voice tools, auto-speak, GUI/TUI panels, host/client modes |
+
+
+---
+
 ### Notable Experience
 - [Cypress Test Helpers for Multi-tab Testing (⭐️47 Stars)](https://github.com/jakedowns/CypressHelpers)
 - [Into3D - Open Source Unity + VLC 3D Video Player Android App for XREAL 1K+ downloads in Play Store (⭐️24 Stars)](https://github.com/jakedowns/Nreal-Unity-Demos/releases)
